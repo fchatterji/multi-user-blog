@@ -3,11 +3,13 @@
 
 {% block content %}
 
-<form role="form" method="post" id="commentForm">
+<form role="form" method="post">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 
   <div class="form-group">
     <label for="content">Comment:</label>
     <textarea name="content" class="form-control" id="content" rows="4" placeholder="Content">{{ comment.content }}</textarea>
+    <p>{{ errors["error_content"] }}</p>
   </div>
 
   <button type="submit" class="btn btn-default">Submit</button>
