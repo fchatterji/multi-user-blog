@@ -28,4 +28,4 @@ Multi-user blog (posts, comments, likes) revived from a 2016 GAE/webapp2 app. St
 - Never commit `.env`, `instance/` or `*.db`.
 - Never render user HTML with `|safe` unless it went through `clean_html`.
 - Don't disable CSRF in tests or app config.
-- Public repo. Commit on the default branch (`master`) and push.
+- Public repo. Commit on the default branch (`main`) and push.
