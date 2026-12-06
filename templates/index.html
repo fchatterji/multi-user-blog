@@ -20,15 +20,15 @@
             {% if user and user.name != post.author.name %}
               <button type="button" class="btn btn-lg pull-right" id="like_button_{{ post.key.urlsafe() }}">
                 <span class="glyphicon glyphicon-thumbs-up"></span>
-                <span class="badge" id="likes_{{ post.key.urlsafe() }}"> {{ post.likes }} </span>        
+                <span class="badge" id="likes_{{ post.key.urlsafe() }}"> {{ post.likes }} </span>
               </button>
             {% endif %}
 
             <!-- If a user is logged in and he is the author, add Edit and delete buttons -->
             {% if user and user.name == post.author.name %}
               <a href="/blog/update/{{ post.key.urlsafe() }}" class="btn btn-primary" role="button">
-                <span class="glyphicon glyphicon-pencil"></span> Edit 
-              </a> 
+                <span class="glyphicon glyphicon-pencil"></span> Edit
+              </a>
               <a href="/blog/delete/{{ post.key.urlsafe() }}" class="btn btn-default" role="button">
                 <span class="glyphicon glyphicon-trash"></span> Delete
               </a>
@@ -82,11 +82,11 @@
 
               </div>
 
-              {% if user and user.name == comment_key.get().author.name %}                    
+              {% if user and user.name == comment_key.get().author.name %}
               <p>
                 <a href="/blog/comment/update/{{ comment_key.urlsafe() }}" class="btn btn-primary" role="button">
-                  <span class="glyphicon glyphicon-pencil"></span> Edit 
-                </a> 
+                  <span class="glyphicon glyphicon-pencil"></span> Edit
+                </a>
                 <a href="/blog/comment/delete/{{ comment_key.urlsafe() }}/{{ post.key.urlsafe() }}" class="btn btn-default" role="button">
                   <span class="glyphicon glyphicon-trash"></span> Delete
                 </a>
@@ -104,7 +104,7 @@
 
 
   <script>
-  
+
       $(document).ready(function() {
 
           var post_key_url = '{{ post.key.urlsafe() }}';
